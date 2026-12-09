@@ -62,7 +62,7 @@ export function CartDrawer({ onOpenCheckout }: CartDrawerProps) {
 
   return (
     <div className="fixed inset-0 z-[60] flex flex-col md:flex-row md:justify-end">
-      {/* Backdrop (Desktop Slide-over Only) */}
+      {/* Backdrop (Desktop Slide-over Only) hehe */}
       <div
         className="hidden md:block fixed inset-0 bg-black/60 backdrop-blur-xs transition-opacity duration-300"
         onClick={() => setIsCartOpen(false)}
